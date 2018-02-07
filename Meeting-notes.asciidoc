@@ -1,3 +1,5 @@
+###### Meetting on 6.2.18
+
 ##### RnD tasks:
 * check a Mohler dataset
 * implement KPCA on an example dataset (English first, then German)
