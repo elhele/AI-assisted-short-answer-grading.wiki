@@ -1,10 +1,10 @@
-RnD tasks:
-- check a Mohler dataset
-- implement KPCA on an example dataset (English first, then German)
-- start working on Professor Kaul's dataset -- labeling and adjustment
+##### RnD tasks:
+* check a Mohler dataset
+* implement KPCA on an example dataset (English first, then German)
+* start working on Professor Kaul's dataset -- labeling and adjustment
 
-Non-RnD tasks:
-- add missing pictures to the website, add German translation (later)
-- finish poster
-- create nbgrader tutorial (en+de)
-- create a video advertising the project
+##### Non-RnD tasks:
+* add missing pictures to the website, add German translation (later)
+* finish poster
+* create nbgrader tutorial (en+de)
+* create a video advertising the project
