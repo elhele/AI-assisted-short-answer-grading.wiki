@@ -17,6 +17,8 @@
 ##### Non-RnD tasks in progress:
 * add missing pictures to the website, add German translation (later)
 * project poster
+
+##### Non-RnD tasks to be done:
 * nbgrader tutorial (en+de)
 * create a video advertising the project (en+de?)
 
