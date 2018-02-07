@@ -15,7 +15,7 @@
 * add missing pictures to the website, add German translation (later)
 * project poster
 * nbgrader tutorial (en+de)
-*create a video advertising the project (en+de?)
+* create a video advertising the project (en+de?)
 
 ##### Non-RnD tasks done:
 * project webpage creation
