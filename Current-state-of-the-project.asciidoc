@@ -2,7 +2,7 @@
 
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
-* KPCA extension from word to sentence n-grams
+* KPCA extension from word to sentence n-grams: https://github.com/elhele/kpca_embeddings
 
 ##### RnD tasks to be done:
 * (?) comparing KPCA with word2vec results
