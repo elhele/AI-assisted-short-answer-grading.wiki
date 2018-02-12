@@ -17,7 +17,7 @@
 
 ##### Non-RnD tasks in progress:
 * add missing pictures to the website, add German translation (later)
-* project poster
+* project poster (https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/poster)
 
 ##### Non-RnD tasks to be done:
 * nbgrader tutorial (en+de)
