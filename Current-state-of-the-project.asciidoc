@@ -5,6 +5,7 @@
 * KPCA extension from word to sentence n-grams: https://github.com/elhele/kpca_embeddings
 
 ##### RnD tasks to be done:
+* data preprocessing
 * (?) comparing KPCA with word2vec results
 * extracting distance between sentences as a feature
 * finding some other textual features and use random forest (?) for grading
