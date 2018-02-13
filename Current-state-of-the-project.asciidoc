@@ -16,12 +16,12 @@
 * AES state of the art
 
 ##### Non-RnD tasks in progress:
-* add missing pictures to the website, add German translation (later)
-* project poster (https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/poster)
+* add website German translation
+* project poster: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/poster
+* nbgrader tutorial (en+de): https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/videos
 
 ##### Non-RnD tasks to be done:
-* nbgrader tutorial (en+de)
 * create a video advertising the project (en+de?)
 
 ##### Non-RnD tasks done:
-* project webpage creation (https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/web https://www.lonebytesoft.com/~elhe/about.html)
+* project webpage creation: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/web https://www.lonebytesoft.com/~elhe/about.html
