@@ -2,11 +2,11 @@
 
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
-* Reimplement n-gram distance comparison for KPCA: bag-of-n-grams; test more parameters; add lemmatization
+* Reimplement n-gram distance comparison for KPCA: bag-of-n-grams; test more parameters; add lemmatization (https://spacy.io/)
 
 ##### RnD tasks to be done:
 * data preprocessing
-* (?) comparing KPCA with word2vec results
+* (?) comparing KPCA with word2vec results -- for words, doc2vec -- for text. As an option -- combine with results from doc2vec just as different features
 * extracting distance between sentences as a feature
 * finding some other textual features and use random forest (?) for grading
 * integration into nbgrader
