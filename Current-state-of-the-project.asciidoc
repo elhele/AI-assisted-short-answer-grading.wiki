@@ -2,8 +2,7 @@
 
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
-* KPCA extension from word to sentence n-grams: https://github.com/elhele/kpca_embeddings
-https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs
+* Reimplement n-gram distance comparison for KPCA: bag-of-n-grams; test more parameters; add lemmatization
 
 ##### RnD tasks to be done:
 * data preprocessing
@@ -15,6 +14,10 @@ https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs
 ##### RnD tasks done:
 * NLP state of the art
 * AES state of the art
+* KPCA extension from word to sentence n-grams: https://github.com/elhele/kpca_embeddings
+https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs 
+* Moving KPCA to a class so it would be more usable
+
 
 ##### Non-RnD tasks in progress:
 * add website German translation
