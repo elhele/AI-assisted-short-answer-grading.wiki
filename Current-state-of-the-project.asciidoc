@@ -23,6 +23,7 @@ https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs
 * add website German translation
 * project poster: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/poster
 * nbgrader tutorial (en+de): https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/videos
+add text labels, audio doesn't make sense
 
 ##### Non-RnD tasks to be done:
 * create a video advertising the project (en+de?)
