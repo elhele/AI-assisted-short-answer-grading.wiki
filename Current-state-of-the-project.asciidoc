@@ -2,13 +2,12 @@
 
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
-* Reimplement n-gram distance comparison for KPCA: bag-of-n-grams; test more parameters; add lemmatization (https://spacy.io/)
+* Implement the following parts of the program architecture:
+** NLP part: spelling correction, lemmatization, punctuation and stop words removal
+** Featurization: distances, metrics (ROUGE), bag-of-n-grams, bag-of-k-skip-n-grams, keywords
 
 ##### RnD tasks to be done:
-* data preprocessing
-* (?) comparing KPCA with word2vec results -- for words, doc2vec -- for text. As an option -- combine with results from doc2vec just as different features
-* extracting distance between sentences as a feature
-* finding some other textual features and use random forest (?) for grading
+** ML: TiMBL, SVM, RF, NN
 * integration into nbgrader
 
 ##### RnD tasks done:
@@ -20,10 +19,10 @@ https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs
 
 
 ##### Non-RnD tasks in progress:
+* website (http://www.eassessmentnrw.de/index.php?id=12708) and pdf summary
 * add website German translation
 * project poster: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/poster
-* nbgrader tutorial (en+de): https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/videos
-add text labels, audio doesn't make sense
+* nbgrader tutorial: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/videos
 
 ##### Non-RnD tasks to be done:
 * create a video advertising the project (en+de?)
