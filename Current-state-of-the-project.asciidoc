@@ -3,7 +3,7 @@
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
 * Implement the following parts of the program architecture:
-** Featurization: distances, metrics (ROUGE), bag-of-n-grams, bag-of-k-skip-n-grams, keywords
+** Featurization: distances, metrics (ROUGE -- https://pypi.python.org/pypi/rouge/0.2.1 or https://github.com/elhele/rouge or https://github.com/panggi/rouge-python), bag-of-n-grams, bag-of-k-skip-n-grams, keywords
 * Integrate to the architecture:
 ** NLP part
 
