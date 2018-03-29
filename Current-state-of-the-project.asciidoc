@@ -4,7 +4,7 @@
 * ASAG state of the art (mostly done)
 * Implement the following parts of the program architecture:
 ** Featurization: distances, metrics (ROUGE), bag-of-n-grams, bag-of-k-skip-n-grams, keywords
-Integrate to the architecture:
+* Integrate to the architecture:
 ** NLP part
 
 ##### RnD tasks to be done:
