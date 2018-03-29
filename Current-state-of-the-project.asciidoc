@@ -14,9 +14,7 @@
 ##### RnD tasks done:
 * NLP state of the art
 * AES state of the art
-* KPCA extension from word to sentence n-grams: https://github.com/elhele/kpca_embeddings
-https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs 
-* Moving KPCA to a class so it would be more usable: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/src
+* KPCA extension from word to sentence n-grams (wrong distance): https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/src
 * NLP part implementation:
 *** spelling correction -- https://pypi.python.org/pypi/autocorrect/0.1.0 or https://datascience.blog.wzb.eu/2016/07/13/autocorrecting-misspelled-words-in-python-using-hunspell/ (the latter is badly compatible with python3)
 *** lemmatization -- https://spacy.io/ or NLTK (http://textminingonline.com/dive-into-nltk-part-iv-stemming-and-lemmatization) 
