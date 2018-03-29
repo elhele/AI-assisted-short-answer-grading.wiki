@@ -3,11 +3,9 @@
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
 * Implement the following parts of the program architecture:
-** NLP part:
-*** spelling correction -- https://pypi.python.org/pypi/autocorrect/0.1.0 or https://datascience.blog.wzb.eu/2016/07/13/autocorrecting-misspelled-words-in-python-using-hunspell/ (the latter is badly compatible with python3)
-*** lemmatization -- https://spacy.io/ or NLTK (http://textminingonline.com/dive-into-nltk-part-iv-stemming-and-lemmatization) 
-*** punctuation and stop words removal -- NLTK
 ** Featurization: distances, metrics (ROUGE), bag-of-n-grams, bag-of-k-skip-n-grams, keywords
+Integrate to the architecture:
+** NLP part
 
 ##### RnD tasks to be done:
 ** ML: TiMBL, SVM, RF, NN
@@ -19,6 +17,10 @@
 * KPCA extension from word to sentence n-grams: https://github.com/elhele/kpca_embeddings
 https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs 
 * Moving KPCA to a class so it would be more usable: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/src
+* NLP part implementation:
+*** spelling correction -- https://pypi.python.org/pypi/autocorrect/0.1.0 or https://datascience.blog.wzb.eu/2016/07/13/autocorrecting-misspelled-words-in-python-using-hunspell/ (the latter is badly compatible with python3)
+*** lemmatization -- https://spacy.io/ or NLTK (http://textminingonline.com/dive-into-nltk-part-iv-stemming-and-lemmatization) 
+*** punctuation and stop words removal -- NLTK
 
 
 ##### Non-RnD tasks in progress:
