@@ -26,11 +26,12 @@ https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/textDocs
 ##### Non-RnD tasks in progress:
 * add website German translation
 * project poster: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/poster
-* nbgrader tutorial: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/videos
 
 ##### Non-RnD tasks to be done:
 * create a video advertising the project (en+de?)
+* video + short report for Stifterverband
 
 ##### Non-RnD tasks done:
 * project webpage creation: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/web https://www.lonebytesoft.com/~elhe/about.html
 * website (http://www.eassessmentnrw.de/index.php?id=12708) and pdf summary
+* nbgrader tutorial: https://github.com/elhele/AI-assisted-short-answer-grading/tree/master/videos
