@@ -1,14 +1,17 @@
-###### 20.2.18
+###### 9.4.18
 
 ##### RnD tasks in progress:
 * ASAG state of the art (mostly done)
 * Implement the following parts of the program architecture:
-** Featurization: distances, metrics (ROUGE -- https://pypi.python.org/pypi/rouge/0.2.1 or https://github.com/elhele/rouge or https://github.com/tagucci/pythonrouge (seems to be better), BLUE - from nltk), bag-of-n-grams, bag-of-k-skip-n-grams, keywords
-* Integrate to the architecture:
-** NLP part
+** Featurization: 
+*** add features: distances, bag-of-n-grams, bag-of-k-skip-n-grams, keywords, length(?)
+*** test features separately
+*** KPCA on the chosen metrics -> cosin distance. Check other distances
+*** Try to train all answers together (shuffle?)
+** ML: RF
 
 ##### RnD tasks to be done:
-** ML: TiMBL, SVM, RF, NN
+** ML: TiMBL, SVM, NN
 * integration into nbgrader
 
 ##### RnD tasks done:
@@ -19,7 +22,9 @@
 *** spelling correction -- https://pypi.python.org/pypi/autocorrect/0.1.0 or https://datascience.blog.wzb.eu/2016/07/13/autocorrecting-misspelled-words-in-python-using-hunspell/ (the latter is badly compatible with python3)
 *** lemmatization -- https://spacy.io/ or NLTK (http://textminingonline.com/dive-into-nltk-part-iv-stemming-and-lemmatization) 
 *** punctuation and stop words removal -- NLTK
-
+** Featurization: 
+*** add features: metrics (ROUGE -- https://pypi.python.org/pypi/rouge/0.2.1 or https://github.com/elhele/rouge or https://github.com/tagucci/pythonrouge (seems to be better), BLUE - from nltk)
+*** determine test/train sizes
 
 ##### Non-RnD tasks in progress:
 * add website German translation
