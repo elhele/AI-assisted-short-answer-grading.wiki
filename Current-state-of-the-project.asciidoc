@@ -1,6 +1,7 @@
 ###### 9.4.18
 
 ##### RnD tasks in progress:
+* use threads
 * ASAG state of the art (mostly done)
 * Implement the following parts of the program architecture:
 ** Featurization: 
