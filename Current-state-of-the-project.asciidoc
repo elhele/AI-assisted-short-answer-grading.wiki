@@ -1,7 +1,6 @@
 ###### 10.4.18
 
 ##### RnD tasks in progress:
-* use threads
 * ASAG state of the art (mostly done)
 * Implement the following parts of the program architecture:
 ** Featurization: 
@@ -28,6 +27,7 @@
 ** Featurization: 
 *** add features: metrics (ROUGE -- https://pypi.python.org/pypi/rouge/0.2.1 or https://github.com/elhele/rouge or https://github.com/tagucci/pythonrouge (seems to be better), BLUE - from nltk)
 *** determine test/train sizes
+* use threads
 
 ##### Non-RnD tasks in progress:
 * add website German translation
