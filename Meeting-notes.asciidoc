@@ -4,3 +4,4 @@
 * get Mohler's ipynb version from Ramesh
 * restructure the project in such a way that it would fit a spaCy pipeline architecture: https://spacy.io/usage/processing-pipelines
 * check the TensorFlow embeddind: https://www.tensorflow.org/hub/modules/google/universal-sentence-encoder/1
+* integration into nbgrader: read data from jupyter files as a text
