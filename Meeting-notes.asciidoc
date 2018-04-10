@@ -1,12 +1,6 @@
-###### Meetting on 6.2.18
+###### Meetting on 10.4.18
 
-##### RnD tasks:
-* check a Mohler dataset
-* implement KPCA on an example dataset (English first, then German)
-* start working on Professor Kaul's dataset -- labeling and adjustment
-
-##### Non-RnD tasks:
-* add missing pictures to the website, add German translation (later)
-* finish poster
-* create nbgrader tutorial (en+de)
-* create a video advertising the project
+* get MRC dataset from Ramesh
+* get Mohler's ipynb version from Ramesh
+* restructure the project in such a way that it would fit a spaCy pipeline architecture: https://spacy.io/usage/processing-pipelines
+* check the TensorFlow embeddind: https://www.tensorflow.org/hub/modules/google/universal-sentence-encoder/1
