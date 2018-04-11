@@ -35,6 +35,7 @@
 
 ##### Non-RnD tasks to be done:
 * create a video advertising the project (en+de?)
+* cut the tutorial and put on the website
 * video + short report for Stifterverband
 
 ##### Non-RnD tasks done:
